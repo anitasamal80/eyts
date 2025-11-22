@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Elegant Yatching Tours</title>
+        <meta char="UTF-8">
+        <meta name=""description" content="Yatching Tours Page" >
+        <meta name="keywords" content="Yatching, yatchs, water, tours, sailing holidays">
+        <meta name="author" content="Anita">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/stylesheet.css"/>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"/>
+    
+    </head>
+    <body>
+        <br/>
+        <br/>
+        <br/>
+        <h2>Elegant Yatching Tours</h2> 
+
+        <nav>
+        
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tours.html">Tours</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+<!--This is a contact form section
+    <div class="contact">
+        <div class="contact-box">
+            <h2>Send us a message:</h2>
+            <form action="form-handler.php">
+                
+                <label for="firstname">First Name</label><br />
+                <input type="text" id="firstname" name="firstname"/><br/>
+                <label for="lastname">Last Name</label><br />
+                <input type="text" id="lastname" name="lastname" /><br /><br/>
+                <label for="subject">Subject</label>
+                <textarea id="subject" name="subject" placeholder="Write Message.." style="height:200px"></textarea>
+                <input type ="submit" value="SUBMIT"/>
+            </form>
+        </div>
+    </div>
+-->
+
+<div class="contact-container">
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+        <div class="contact-left-title">
+            <h2>Get In Touch</h2>
+            <hr>
+        </div>
+        <input type="hidden" name="access_key" value="322c0482-05ce-4687-bc0d-11301fee2bb4">
+        <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required >
+        <input type="email" name="email" placeholder="Your email" class="contact-inputs" required >
+        <textarea name="message" placeholder="your message" class="contact-inputs" required></textarea>
+        <button type="submit">submit</button>
+    </form>
+    <div class="contact-right">
+        <img src="images/yat4.jpg" alt="picture of yatch" >
+    </div>
+</div>
+
+    <!--This is the footer section-->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Elegant Yatching Tours. All Right Reserved. </p>
+            
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tours.html">Tours</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <p class="footer-social">
+                <i style='font-size:24px' class='fab'>&#xf082;</i>
+                <i style='font-size:24px' class='fab'>&#xf16d;</i>
+                <i style="font-size:24px" class="fab">&#xf099;</i>    
+            </p>
+
+        </div>
+
+        
+        
+    </footer>
+    
+    </body>
+</html>
